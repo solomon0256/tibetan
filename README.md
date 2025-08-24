@@ -6,3 +6,4 @@ This project is based on [OpenSaas](https://opensaas.sh) template and consists o
 3. `blog` - Your blog / docs, built with [Astro](https://docs.astro.build) based on [Starlight](https://starlight.astro.build/) template.
 
 For more details, check READMEs of each respective directory!
+# tibetan
