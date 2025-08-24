@@ -1,0 +1,31 @@
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Wasp build output
+.wasp/
+app/.wasp/
+build/
+dist/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Editor
+.vscode/
+.idea/
+
+# TypeScript cache
+*.tsbuildinfo
